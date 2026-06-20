@@ -1,0 +1,74 @@
+{
+  "monthlyRevenue": [
+    { "month": "Jan", "value": 8420 },
+    { "month": "Feb", "value": 9150 },
+    { "month": "Mar", "value": 9780 },
+    { "month": "Apr", "value": 10240 },
+    { "month": "May", "value": 10980 },
+    { "month": "Jun", "value": 11420 },
+    { "month": "Jul", "value": 11890 },
+    { "month": "Aug", "value": 12150 },
+    { "month": "Sep", "value": 11680 },
+    { "month": "Oct", "value": 12340 },
+    { "month": "Nov", "value": 12890 },
+    { "month": "Dec", "value": 13240 }
+  ],
+  "monthlyOrders": [
+    { "month": "Jan", "value": 892 },
+    { "month": "Feb", "value": 934 },
+    { "month": "Mar", "value": 978 },
+    { "month": "Apr", "value": 1012 },
+    { "month": "May", "value": 1056 },
+    { "month": "Jun", "value": 1098 },
+    { "month": "Jul", "value": 1124 },
+    { "month": "Aug", "value": 1156 },
+    { "month": "Sep", "value": 1102 },
+    { "month": "Oct", "value": 1188 },
+    { "month": "Nov", "value": 1246 },
+    { "month": "Dec", "value": 1284 }
+  ],
+  "recentActivity": [
+    {
+      "id": "1",
+      "type": "sale",
+      "title": "Order #RF-4821 completed",
+      "detail": "Premium Leather Wallet — $89.00",
+      "time": "12 min ago"
+    },
+    {
+      "id": "2",
+      "type": "inventory",
+      "title": "Stock updated",
+      "detail": "Wireless Earbuds Pro dropped to 8 units",
+      "time": "34 min ago"
+    },
+    {
+      "id": "3",
+      "type": "sale",
+      "title": "Order #RF-4819 completed",
+      "detail": "Organic Cotton Hoodie — $64.00",
+      "time": "1 hr ago"
+    },
+    {
+      "id": "4",
+      "type": "inventory",
+      "title": "Restock received",
+      "detail": "Stainless Water Bottle +120 units",
+      "time": "2 hr ago"
+    },
+    {
+      "id": "5",
+      "type": "sale",
+      "title": "Order #RF-4815 completed",
+      "detail": "Smart Desk Lamp — $129.00",
+      "time": "3 hr ago"
+    },
+    {
+      "id": "6",
+      "type": "inventory",
+      "title": "Low stock alert",
+      "detail": "Ceramic Coffee Mug Set — 5 units left",
+      "time": "4 hr ago"
+    }
+  ]
+}

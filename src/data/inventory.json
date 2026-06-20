@@ -1,0 +1,362 @@
+[
+  {
+    "id": "1",
+    "productName": "Classic Denim Jacket",
+    "category": "Apparel",
+    "sku": "RF-AP-001",
+    "stock": 142,
+    "price": 89.99,
+    "status": "In Stock"
+  },
+  {
+    "id": "2",
+    "productName": "Organic Cotton Hoodie",
+    "category": "Apparel",
+    "sku": "RF-AP-002",
+    "stock": 86,
+    "price": 64,
+    "status": "In Stock"
+  },
+  {
+    "id": "3",
+    "productName": "Merino Wool Sweater",
+    "category": "Apparel",
+    "sku": "RF-AP-003",
+    "stock": 12,
+    "price": 118,
+    "status": "Low Stock"
+  },
+  {
+    "id": "4",
+    "productName": "Slim Fit Chinos",
+    "category": "Apparel",
+    "sku": "RF-AP-004",
+    "stock": 0,
+    "price": 72.5,
+    "status": "Out of Stock"
+  },
+  {
+    "id": "5",
+    "productName": "Linen Summer Shirt",
+    "category": "Apparel",
+    "sku": "RF-AP-005",
+    "stock": 54,
+    "price": 58,
+    "status": "In Stock"
+  },
+  {
+    "id": "6",
+    "productName": "Performance Running Shorts",
+    "category": "Apparel",
+    "sku": "RF-AP-006",
+    "stock": 38,
+    "price": 45,
+    "status": "In Stock"
+  },
+  {
+    "id": "7",
+    "productName": "Waterproof Rain Jacket",
+    "category": "Apparel",
+    "sku": "RF-AP-007",
+    "stock": 9,
+    "price": 134,
+    "status": "Low Stock"
+  },
+  {
+    "id": "8",
+    "productName": "Cashmere Scarf",
+    "category": "Apparel",
+    "sku": "RF-AP-008",
+    "stock": 24,
+    "price": 96,
+    "status": "In Stock"
+  },
+  {
+    "id": "9",
+    "productName": "Premium Leather Wallet",
+    "category": "Accessories",
+    "sku": "RF-AC-009",
+    "stock": 67,
+    "price": 89,
+    "status": "In Stock"
+  },
+  {
+    "id": "10",
+    "productName": "Stainless Water Bottle",
+    "category": "Accessories",
+    "sku": "RF-AC-010",
+    "stock": 210,
+    "price": 34.99,
+    "status": "In Stock"
+  },
+  {
+    "id": "11",
+    "productName": "Ceramic Coffee Mug Set",
+    "category": "Home",
+    "sku": "RF-HM-011",
+    "stock": 5,
+    "price": 42,
+    "status": "Low Stock"
+  },
+  {
+    "id": "12",
+    "productName": "Smart Desk Lamp",
+    "category": "Electronics",
+    "sku": "RF-EL-012",
+    "stock": 31,
+    "price": 129,
+    "status": "In Stock"
+  },
+  {
+    "id": "13",
+    "productName": "Wireless Earbuds Pro",
+    "category": "Electronics",
+    "sku": "RF-EL-013",
+    "stock": 8,
+    "price": 149,
+    "status": "Low Stock"
+  },
+  {
+    "id": "14",
+    "productName": "USB-C Charging Hub",
+    "category": "Electronics",
+    "sku": "RF-EL-014",
+    "stock": 44,
+    "price": 59.99,
+    "status": "In Stock"
+  },
+  {
+    "id": "15",
+    "productName": "Bluetooth Speaker Mini",
+    "category": "Electronics",
+    "sku": "RF-EL-015",
+    "stock": 0,
+    "price": 79,
+    "status": "Out of Stock"
+  },
+  {
+    "id": "16",
+    "productName": "Mechanical Keyboard",
+    "category": "Electronics",
+    "sku": "RF-EL-016",
+    "stock": 19,
+    "price": 119,
+    "status": "In Stock"
+  },
+  {
+    "id": "17",
+    "productName": "4K Webcam",
+    "category": "Electronics",
+    "sku": "RF-EL-017",
+    "stock": 7,
+    "price": 89,
+    "status": "Low Stock"
+  },
+  {
+    "id": "18",
+    "productName": "Portable Power Bank",
+    "category": "Electronics",
+    "sku": "RF-EL-018",
+    "stock": 93,
+    "price": 49.99,
+    "status": "In Stock"
+  },
+  {
+    "id": "19",
+    "productName": "Yoga Mat Premium",
+    "category": "Fitness",
+    "sku": "RF-FT-019",
+    "stock": 56,
+    "price": 39,
+    "status": "In Stock"
+  },
+  {
+    "id": "20",
+    "productName": "Adjustable Dumbbell Set",
+    "category": "Fitness",
+    "sku": "RF-FT-020",
+    "stock": 11,
+    "price": 249,
+    "status": "Low Stock"
+  },
+  {
+    "id": "21",
+    "productName": "Resistance Band Kit",
+    "category": "Fitness",
+    "sku": "RF-FT-021",
+    "stock": 78,
+    "price": 29.99,
+    "status": "In Stock"
+  },
+  {
+    "id": "22",
+    "productName": "Foam Roller",
+    "category": "Fitness",
+    "sku": "RF-FT-022",
+    "stock": 0,
+    "price": 24,
+    "status": "Out of Stock"
+  },
+  {
+    "id": "23",
+    "productName": "Trail Running Shoes",
+    "category": "Footwear",
+    "sku": "RF-FW-023",
+    "stock": 34,
+    "price": 129,
+    "status": "In Stock"
+  },
+  {
+    "id": "24",
+    "productName": "Leather Chelsea Boots",
+    "category": "Footwear",
+    "sku": "RF-FW-024",
+    "stock": 6,
+    "price": 189,
+    "status": "Low Stock"
+  },
+  {
+    "id": "25",
+    "productName": "Canvas Sneakers",
+    "category": "Footwear",
+    "sku": "RF-FW-025",
+    "stock": 88,
+    "price": 74,
+    "status": "In Stock"
+  },
+  {
+    "id": "26",
+    "productName": "Hiking Boots Pro",
+    "category": "Footwear",
+    "sku": "RF-FW-026",
+    "stock": 15,
+    "price": 159,
+    "status": "In Stock"
+  },
+  {
+    "id": "27",
+    "productName": "Silk Pillowcase",
+    "category": "Home",
+    "sku": "RF-HM-027",
+    "stock": 41,
+    "price": 38,
+    "status": "In Stock"
+  },
+  {
+    "id": "28",
+    "productName": "Bamboo Bed Sheets",
+    "category": "Home",
+    "sku": "RF-HM-028",
+    "stock": 22,
+    "price": 89,
+    "status": "In Stock"
+  },
+  {
+    "id": "29",
+    "productName": "Scented Candle Trio",
+    "category": "Home",
+    "sku": "RF-HM-029",
+    "stock": 3,
+    "price": 28,
+    "status": "Low Stock"
+  },
+  {
+    "id": "30",
+    "productName": "Cast Iron Skillet",
+    "category": "Home",
+    "sku": "RF-HM-030",
+    "stock": 17,
+    "price": 64,
+    "status": "In Stock"
+  },
+  {
+    "id": "31",
+    "productName": "Glass Storage Containers",
+    "category": "Home",
+    "sku": "RF-HM-031",
+    "stock": 0,
+    "price": 32,
+    "status": "Out of Stock"
+  },
+  {
+    "id": "32",
+    "productName": "Minimalist Wall Clock",
+    "category": "Home",
+    "sku": "RF-HM-032",
+    "stock": 29,
+    "price": 45,
+    "status": "In Stock"
+  },
+  {
+    "id": "33",
+    "productName": "Polarized Sunglasses",
+    "category": "Accessories",
+    "sku": "RF-AC-033",
+    "stock": 52,
+    "price": 68,
+    "status": "In Stock"
+  },
+  {
+    "id": "34",
+    "productName": "Leather Belt",
+    "category": "Accessories",
+    "sku": "RF-AC-034",
+    "stock": 14,
+    "price": 54,
+    "status": "Low Stock"
+  },
+  {
+    "id": "35",
+    "productName": "Canvas Tote Bag",
+    "category": "Accessories",
+    "sku": "RF-AC-035",
+    "stock": 63,
+    "price": 36,
+    "status": "In Stock"
+  },
+  {
+    "id": "36",
+    "productName": "Travel Backpack 28L",
+    "category": "Accessories",
+    "sku": "RF-AC-036",
+    "stock": 27,
+    "price": 98,
+    "status": "In Stock"
+  },
+  {
+    "id": "37",
+    "productName": "Wool Beanie",
+    "category": "Accessories",
+    "sku": "RF-AC-037",
+    "stock": 0,
+    "price": 22,
+    "status": "Out of Stock"
+  },
+  {
+    "id": "38",
+    "productName": "Touchscreen Gloves",
+    "category": "Accessories",
+    "sku": "RF-AC-038",
+    "stock": 18,
+    "price": 26,
+    "status": "In Stock"
+  },
+  {
+    "id": "39",
+    "productName": "Insulated Lunch Box",
+    "category": "Accessories",
+    "sku": "RF-AC-039",
+    "stock": 9,
+    "price": 31,
+    "status": "Low Stock"
+  },
+  {
+    "id": "40",
+    "productName": "Reusable Produce Bags",
+    "category": "Accessories",
+    "sku": "RF-AC-040",
+    "stock": 105,
+    "price": 14.99,
+    "status": "In Stock"
+  }
+]
